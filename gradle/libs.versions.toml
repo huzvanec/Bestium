@@ -5,8 +5,8 @@ shadow = "9.6.1"
 publish = "0.37.0"
 paperweight = "2.0.0-SNAPSHOT"
 minecraft = "26.3"
-run-paper = "3.1.0"
-bettermodel = "3.8.0"
+run-paper = "3.2.0"
+bettermodel = "3.9.0"
 
 [libraries]
 kotlin-plugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
